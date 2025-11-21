@@ -60,8 +60,8 @@ $
 
 21601
 Telenor HU"TelenorH
-
-21603DIGI HU"DIGI HU
+(
+21603Digi.Mobile Hungary"DIGI-HUN
 
 21630
 Telekom HU"THU
@@ -282,10 +282,12 @@ Beeline UA"Beeline
 Telekom.de"TDG
  
 26202Vodafone.de"Vodafone
-
-26203o2 - de"o2 - de
+
+26203E-Plus"E-Plus
 
 26207o2 - de"o2 - de
+
+26208o2 - de"o2 - de
 
 26601GIBTEL"GIBTEL
 
@@ -418,8 +420,6 @@ Mobilicity"Mobilici
 302370Fido"Fido
 
 302380KNET"KNET
-
-302480SSi"SSi
 
 302490Freedom"Freedom
 
@@ -534,8 +534,6 @@ $
 310840telna Mobile"telna
 
 310880USAACSI"ACSIAC
-
-310890Verizon"Verizon
 
 310990	Worldcall"Evolve
 
@@ -773,8 +771,6 @@ IND airtel"airtel
 40429Aircel"Aircel
 !
 404030Vodafone IN"Vodafone
- 
-40430Vodafone IN"Vodafone
 
 40431
 IND airtel"airtel
@@ -1172,8 +1168,8 @@ IN Telenor"Telenor
 
 41006
 Telenor PK"TELENOR
-
-41007Jazz"Jazz
+
+41007WaridTel"WaridTel
 
 41201AF AWCC"AWCC
 
@@ -1481,8 +1477,8 @@ Banglalink"BL
 50219	MY CELCOM"CELCOM
 
 502152Yes 4G"Yes 4G
-
-502153unifi"unifi
+
+502153webe"webe
 
 502156MYSALTEL"ALTEL
 "
@@ -1495,8 +1491,6 @@ Banglalink"BL
 505063TELSTRA"3TELSTRA
 
 50510Norfolk Telecom"NT
-
-50550Pivotel"Pivotel
 "
 50571Telstra Mobile"Telstra
 "
@@ -1621,8 +1615,8 @@ CK KOKANET"KOKANET
 60202vodafone EG"voda EG
 
 60203Etisalat"Etisalat
-
-60204EGYwe"we
+
+60204te"te
 
 60301ALG Mobilis"Mobilis
 
@@ -1671,9 +1665,6 @@ MALITEL ML"MALITEL
 
 61002	ORANGE ML"OML
 
-61003
-TELECEL ML"TELECEL
-
 61101	Orange GN"ORANGEGN
 
 61102GN LAGUI"LAGUI
@@ -1711,8 +1702,8 @@ TELECEL ML"TELECEL
 61604BELL BENIN COMMUNICATION"BBCOM
 
 61605GloBenin"GloBenin
-
-61701CELLPLUS-MRU"my.t
+
+61701CELLPLUS-MRU"CELL +
 
 61703MTML"MTML
 
@@ -1731,12 +1722,11 @@ TELECEL ML"TELECEL
 62001GH MTN"MTN
  
 62002GH Vodafone"Vodafone
-
+
 62003
-AirtelTigo"ATL-TIGO
-
-62006
-AirtelTigo"ATL-TIGO
+Tigo Ghana"MIC
+
+62006Airtel"Airtel
 
 62120Airtel"Airtel
 
@@ -2132,11 +2122,9 @@ AeroMobile"AeroMob
 90115OnAir"OnAir
 
 90126TIM@sea"TIM@sea
-
-90144AT&T"AT&T
 
 90145AISatSea"AISatSea
 
-90146	Telecom26"	Telecom26
-
-90150EchoStar Mobile"EML(Published TS25 Database 19 February 2018
+90150EchoStar Mobile"EML
+
+991044AT&T"AT&T(Published TS25 Database 13 November 2017
