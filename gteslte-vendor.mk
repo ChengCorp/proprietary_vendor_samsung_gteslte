@@ -47,7 +47,9 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/bcmdhd_mfg.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/bcmdhd_mfg.bin \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/bcmdhd_sta.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/bcmdhd_sta.bin \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/nvram_mfg.txt:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_mfg.txt \
+    vendor/samsung/gteslte/proprietary/vendor/etc/wifi/nvram_mfg.txt_FD:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_mfg.txt_FD \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/nvram_net.txt:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net.txt \
+    vendor/samsung/gteslte/proprietary/vendor/etc/wifi/nvram_net.txt_FD:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net.txt_FD \
     vendor/samsung/gteslte/proprietary/lib/hw/camera.vendor.exynos5.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/camera.vendor.exynos5.so \
     vendor/samsung/gteslte/proprietary/lib/hw/sensors.universal3475.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/sensors.universal3475.so \
     vendor/samsung/gteslte/proprietary/lib/libexynoscameraexternal.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynoscameraexternal.so \
@@ -150,4 +152,5 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gteslte/proprietary/vendor/firmware/es305_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/es305_fw.bin \
     vendor/samsung/gteslte/proprietary/vendor/firmware/es305_fw_bypass.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/es305_fw_bypass.bin \
     vendor/samsung/gteslte/proprietary/vendor/firmware/mfc_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mfc_fw.bin \
+    vendor/samsung/gteslte/proprietary/vendor/firmware/ram_patch.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/ram_patch.fw \
     vendor/samsung/gteslte/proprietary/vendor/firmware/sec_s3fwrn7_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/sec_s3fwrn7_firmware.bin

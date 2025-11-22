@@ -1,4 +1,4 @@
-# SS 43454 Tab E Rev0.2 NVRAM 20150805 for FW57 (TX setting & TSSIcal for SAR)
+# SS 43454 New A710F Rev0.2 NVRAM 20151104
 
 NVRAMRev=$Rev: 498373 $
 sromrev=11
@@ -34,35 +34,32 @@ AvVmid_c0=0,157,1,126,1,126,1,126,1,126
 ag0=0
 ag1=0
 
-## new PA parameter with filter matching for Rev0.2
-pa2ga0=0xff55,0x1781,0xfd4e
-pa2ga1=0xff76,0x10f3,0xfdb2
-pa5ga0=0xff4e,0x162b,0xfd5a,0xff46,0x15e0,0xfd58,0xff53,0x1580,0xfd63,0xff68,0x1531,0xfd7b
-pa5ga1=0xff95,0x1012,0xfdc7,0xff98,0x1003,0xfdc3,0xffd6,0x0f9d,0xfdd5,0x0023,0x102e,0xfdb5
+## new PA parameter with filter matching
+pa2ga0=0xff4f,0x1741,0xfd48
+pa2ga1=0xff5e,0x0fe8,0xfdd8
+#pa5ga0=0xff4f,0x15c1,0xfd6a,0xff4f,0x161d,0xfd62,0xff5c,0x163a,0xfd70,0xff8a,0x16d5,0xfda2
+pa5ga0=0xff4f,0x15c1,0xfd6a,0xff4f,0x161d,0xfd62,0xff5c,0x15ba,0xfd7a,0xff8a,0x15d5,0xfdb1
+pa5ga1=0xff60,0x0ec4,0xfdf6,0xff55,0x0e20,0xfe0b,0xff6a,0x0edb,0xfdf7,0xff7f,0x0ec3,0xfdfc
 
-cckpwroffset0=-3
-cckbw202gpo=0x6665
+cckpwroffset0=0
 
-maxp2ga0=74
-ofdmlrbw202gpo=0x0077
-dot11agofdmhrbw202gpo=0x8888
-mcsbw202gpo=0xaa666665
+maxp2ga0=78
+ofdmlrbw202gpo=0x0044
+dot11agofdmhrbw202gpo=0x6644
+mcsbw202gpo=0xccaaa886
 maxp5ga0=74,74,74,74
-mcsbw205glpo=0x88aaaaaa
-mcsbw205gmpo=0x88aaaaaa
-mcsbw205ghpo=0x88aaaaaa
-mcsbw405glpo=0xaa888888
-mcsbw405gmpo=0xaa888888
-mcsbw405ghpo=0xaa888888
-mcsbw805glpo=0xcccaaa86
-mcsbw805gmpo=0xcccaaa86
-mcsbw805ghpo=0xcccaaa86
-
+mcsbw205glpo=0x88888864
+mcsbw205gmpo=0x88888864
+mcsbw205ghpo=0x88888864
+mcsbw405glpo=0xaaa88864
+mcsbw405gmpo=0xaaa88864
+mcsbw405ghpo=0xaaa88864
+cckpwroffset0=0	
 
 itrsw=1
 pdoffset2g40ma0=10
-pdoffset40ma0=0xaaaa
-pdoffset80ma0=0xaaaa
+pdoffset40ma0=0x8888
+pdoffset80ma0=0x8888
 extpagain5g=2
 extpagain2g=2
 lowpowerrange2g=0
@@ -85,8 +82,6 @@ muxenab=0x10
 vcodivmode=1
 deadman_to=481500000
 
-ldo1=4
-
 ed_thresh2g=-54
 ed_thresh5g=-54
 eu_edthresh2g=-54
@@ -96,24 +91,32 @@ eu_edthresh5g=-54
 #dynamicsarctrl_5g=0x000000ac
 
 #rssi_delta
-rssi_delta_2g_c0=0,0,0,0
-rssi_delta_5gl_c0=0,0,0,0,0,0
-rssi_delta_5gml_c0=0,0,0,0,0,0
-rssi_delta_5gmu_c0=0,0,0,0,0,0
-rssi_delta_5gh_c0=0,0,0,0,0,0
+#rssi_delta_2g_c0=-2,-2,0,0
+#rssi_delta_5gl_c0=-4,0,-4,0,-4,0
+#rssi_delta_5gml_c0=-4,0,-4,0,-4,0
+#rssi_delta_5gmu_c0=-4,0,-4,0,-4,0
+#rssi_delta_5gh_c0=-4,0,-4,0,-4,0
 
-#PWR_Offsets
-powoffs2gtna0=0,0,0,0,0,0,0,-1,-1,-1,-1,0,1,0
-powoffs5g20mtna0=0,0,0,0,0,0,0
-powoffs5g40mtna0=0,0,0,0,0
-powoffs5g80mtna0=0,0,0,0,0
-sbpowoffs5g20mtna0=0,0,0,0
-sbpowoffs5g40mtna0=0,0,0,0
-sbpowoffs5g80mtna0=0,0,0,0 
+powoffs2gtna0=0,0,0,-4,-4,-4,-4,-4,-4,0,0,0,2,0
+#powoffs5g20mtna0=0,0,0,0,0,0,0
+#powoffs5g40mtna0=0,0,0,0,0
+#powoffs5g80mtna0=0,0,0,0,0
+#sbpowoffs5g20mtna0=0,0,0,0
+#sbpowoffs5g40mtna0=0,0,0,0
+#sbpowoffs5g80mtna0=0,0,0,0 
+ldo1=4
 
 rawtempsense=0x1ff
 cckPwrIdxCorr=3
 dot11b_opts=0x3aa85
 
-btc_params1003=0
-btc_params1005=0
+# 2G CH12/CH13 TX power limit
+fccpwrch12=4
+fccpwrch13=4
+fccpwroverride=0
+
+#xtal_swcapio=0x0000
+btc_params8=25000
+btc_params6=20
+btc_params95=9
+btc_params84=7000
