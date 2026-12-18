@@ -55,9 +55,9 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/nvram_net.txt:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net.txt \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/nvram_net.txt_FD:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net.txt_FD \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/nvram_net_t377w.txt:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net_t377w.txt \
-    vendor/samsung/gteslte/proprietary/lib/hw/camera.vendor.exynos5.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/camera.vendor.exynos5.so \
+    vendor/samsung/gteslte/proprietary/vendor/lib/hw/camera.vendor.exynos5.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/camera.vendor.exynos5.so \
     vendor/samsung/gteslte/proprietary/lib/hw/sensors.universal3475.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/sensors.universal3475.so \
-    vendor/samsung/gteslte/proprietary/lib/libexynoscameraexternal.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynoscameraexternal.so \
+    vendor/samsung/gteslte/proprietary/vendor/lib/libexynoscameraexternal.so:$(TARGET_COPY_OUT_VENDOR)/lib/libexynoscameraexternal.so \
     vendor/samsung/gteslte/proprietary/lib/libsec-ril-dsds.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libsec-ril-dsds.so \
     vendor/samsung/gteslte/proprietary/lib/libsec-ril.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libsec-ril.so \
     vendor/samsung/gteslte/proprietary/lib/libcutils_symbol.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libcutils_symbol.so \
