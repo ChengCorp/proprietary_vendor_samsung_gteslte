@@ -44,12 +44,17 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/gteslte/proprietary/etc/firmware/audience-es804-data.bin:$(TARGET_COPY_OUT_SYSTEM)/etc/firmware/audience-es804-data.bin \
     vendor/samsung/gteslte/proprietary/etc/firmware/audience-es804-fw.bin:$(TARGET_COPY_OUT_SYSTEM)/etc/firmware/audience-es804-fw.bin \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/bcmdhd_apsta.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/bcmdhd_apsta.bin \
+    vendor/samsung/gteslte/proprietary/vendor/etc/wifi/bcmdhd_apsta_t377w.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/bcmdhd_apsta_t377w.bin \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/bcmdhd_mfg.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/bcmdhd_mfg.bin \
+    vendor/samsung/gteslte/proprietary/vendor/etc/wifi/bcmdhd_mfg_t377w.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/bcmdhd_mfg_t377w.bin \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/bcmdhd_sta.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/bcmdhd_sta.bin \
+    vendor/samsung/gteslte/proprietary/vendor/etc/wifi/bcmdhd_sta_t377w.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/bcmdhd_sta_t377w.bin \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/nvram_mfg.txt:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_mfg.txt \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/nvram_mfg.txt_FD:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_mfg.txt_FD \
+    vendor/samsung/gteslte/proprietary/vendor/etc/wifi/nvram_mfg_t377w.txt:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_mfg_t377w.txt \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/nvram_net.txt:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net.txt \
     vendor/samsung/gteslte/proprietary/vendor/etc/wifi/nvram_net.txt_FD:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net.txt_FD \
+    vendor/samsung/gteslte/proprietary/vendor/etc/wifi/nvram_net_t377w.txt:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net_t377w.txt \
     vendor/samsung/gteslte/proprietary/lib/hw/camera.vendor.exynos5.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/camera.vendor.exynos5.so \
     vendor/samsung/gteslte/proprietary/lib/hw/sensors.universal3475.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/sensors.universal3475.so \
     vendor/samsung/gteslte/proprietary/lib/libexynoscameraexternal.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynoscameraexternal.so \
